@@ -1,5 +1,5 @@
 .{
-    .name = .zquickjs,
+    .name = .quickjs,
     .version = "0.0.1",
     .dependencies = .{
         .quickjs = .{
@@ -12,6 +12,12 @@
         },
     },
     .minimum_zig_version = "0.17.1",
-    .paths = .{ "build.zig", "build.zig.zon", "quickjs_test.zig", "README.md", "LICENSE" },
-    .fingerprint = 0xe66fdf67f00a9274,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "quickjs_test.zig",
+        "README.md",
+        "LICENSE",
+    },
+    .fingerprint = 0x23b15228e666d6da,
 }

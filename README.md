@@ -1,4 +1,4 @@
-# zquickjs
+# quickjs
 
 [quickjs-ng](https://github.com/quickjs-ng/quickjs) packaged for Zig 0.17.
 
@@ -23,17 +23,17 @@
 Add the dependency:
 
 ```sh
-zig fetch --save=zquickjs git+<repository-url>
+zig fetch --save=quickjs git+<repository-url>
 ```
 
 Import the module in your `build.zig`:
 
 ```zig
-const zquickjs = b.dependency("zquickjs", .{
+const quickjs = b.dependency("quickjs", .{
     .target = target,
     .optimize = optimize,
 });
-exe.root_module.addImport("quickjs", zquickjs.module("quickjs"));
+exe.root_module.addImport("quickjs", quickjs.module("quickjs"));
 ```
 
 Call the C API from Zig:
@@ -54,7 +54,7 @@ pub fn main() !void {
 ```
 
 To link C code against the library instead, use
-`zquickjs.artifact("quickjs")`.
+`quickjs.artifact("quickjs")`.
 
 ## License
 
